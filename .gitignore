@@ -1,0 +1,32 @@
+# Secrets and local environments
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs, caches, temporary files, and local dependencies
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+logs/
+tmp/
+temp/
+node_modules/
+coverage/
+dist/
+build/
+
+# Editor and operating-system metadata
+.vscode/
+.idea/
+.history/
+.fleet/
+.DS_Store
+Thumbs.db
+*.code-workspace
